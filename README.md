@@ -2,7 +2,7 @@
 
 **Smart video speed control with per-site memory, customizable keyboard shortcuts, and frame-by-frame stepping.**
 
-IMGLAB Video Speed Control lets you adjust playback speed on videos across the web using a clean, draggable on-page controller or keyboard shortcuts. It remembers your preferred speed for each website, supports favourite-speed cycling, and lets you block sites where speed control is not appropriate or compatible.
+IMGLAB Video Speed Control lets you adjust video playback speed across websites with a clean, draggable on-page controller or keyboard shortcuts. It remembers your preferred speed for each site, supports favourite-speed cycling, and lets you block websites where speed control is not appropriate or compatible.
 
 ## Features
 
@@ -14,14 +14,14 @@ A minimal floating controller appears on supported videos:
 
 - Drag the controller anywhere on the page.
 - Use the minus and plus buttons to adjust playback speed.
-- Double-click the speed display to switch between **1×** and your preferred speed.
+- Double-click the speed display to switch instantly between **1×** and your preferred speed.
 - Adjust the controller's opacity in the extension popup.
 
 ### Per-site speed memory
 
 The extension remembers the last playback speed you used on each website and applies it automatically when you return.
 
-For example, you can use **1.75×** on YouTube, **2×** on a lecture site, and **1×** when watching movies. Each site keeps its own preference.
+For example, use **1.75×** on YouTube, **2×** on a lecture site, and **1×** when watching movies. Each site keeps its own preference.
 
 ### Customizable keyboard shortcuts
 
@@ -40,11 +40,11 @@ Control playback speed without reaching for the on-page controller. All speed-co
 
 ### Favourite-speed cycle
 
-Create a list of frequently used speeds, such as **1.25× → 1.5× → 1.75×**. Press `B` to move to the next speed in the list.
+Create a list of frequently used speeds, such as **1.25× → 1.5× → 1.75×**. Press `B` to move through the list.
 
 ### Frame-by-frame stepping
 
-On supported sites, pause a video and use the comma (`,`) and period (`.`) keys to move backward or forward one frame at a time. This is useful for reviewing movement, analysing footage, or locating a specific moment. On YouTube, these keys remain reserved for YouTube's own controls.
+On supported websites, pause a video and use the comma (`,`) and period (`.`) keys to move backward or forward one frame at a time. This is useful for reviewing movement, analysing footage, or locating a specific moment.
 
 ### Website block list
 
@@ -64,7 +64,7 @@ Use the extension popup to configure:
 - Keyboard shortcuts
 - Blocked websites
 
-Your settings are saved using Chrome's built-in storage and synced across your Chrome browsers.
+Settings are saved using Chrome's built-in storage. When Chrome Sync is enabled, Chrome can synchronize supported settings across your signed-in Chrome browsers.
 
 ## YouTube compatibility
 
@@ -76,25 +76,21 @@ YouTube's single-page navigation is also supported. The overlay and playback-spe
 
 ## Privacy
 
-**No data collection. No analytics. No tracking. No external servers.**
+The extension does not use analytics or tracking and does not send browsing activity or video content to IMGLAB-operated servers. Settings are stored through Chrome's built-in storage. When Chrome Sync is enabled, Chrome may synchronize settings through Google's services.
 
-Your settings are stored locally on your device using Chrome's built-in storage. The extension does not collect personal information or track your browsing activity.
-
-For the full privacy policy, visit [imglab.net](https://imglab.net/).
+Read the [Privacy Policy](./PRIVACY.md) for details.
 
 ## Part of the IMGLAB extension suite
 
-IMGLAB Video Speed Control is part of the IMGLAB browser extension suite, alongside IMGLAB Video Screenshot, a simple way to capture frames from videos.
+IMGLAB Video Speed Control is part of the IMGLAB browser extension suite, alongside **IMGLAB Video Screenshot**, a simple way to capture frames from videos.
 
-## Documentation
+## Support
 
-- [About IMGLAB Video Speed Control](https://imglab.net/en/imglab-video-speed-control-chrome-extension/)
-- [User Guide](https://imglab.net/en/imglab-video-speed-control-user-guide/)
-- [IMGLAB Website](https://imglab.net/)
+For bug reports, questions, or feature requests, open an issue in this repository. Replace `YOUR_GITHUB_USERNAME` below with the GitHub account or organization that owns the repository:
 
-## Support the project
+[Open a support issue](https://github.com/YOUR_GITHUB_USERNAME/imglab-video-speed-control/issues)
 
-If you find this extension useful, consider supporting its development:
+If you find the extension useful, you can also support its development:
 
 - [Ko-fi](https://ko-fi.com/imglab)
 - [Buy Me a Coffee](https://buymeacoffee.com/imglab)
